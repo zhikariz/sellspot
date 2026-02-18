@@ -3,7 +3,7 @@ const FaqsData = [
     id: 1,
     question: "What is SellSpot?",
     answer:
-      "SellSpot is a cutting-edge mobile application that serves as a marketplace platform connecting buyers and sellers worldwide. It's designed to streamline the buying and selling experience, making it easier and more convenient for users to discover, connect, and transact.",
+      "Selsspot is a cutting-edge mobile application that serves as a marketplace platform connecting buyers and sellers worldwide. It's designed to streamline the buying and selling experience, making it easier and more convenient for users to discover, connect, and transact.",
   },
   {
     id: 2,
